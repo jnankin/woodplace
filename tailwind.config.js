@@ -15,7 +15,7 @@ module.exports = {
         'brand-light': '#f9fafb',
       },
       fontFamily: {
-        'sans': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        'sans': ['Raleway', 'system-ui', '-apple-system', 'sans-serif'],
       }
     },
   },
